@@ -1,0 +1,29 @@
+[package]
+name = "cbz-tools"
+version = "0.1.0"
+edition = "2024"
+description = "Turns image folders, CBZ, CBR, CB7, PDF and EPUB files into a clean CBZ library for tanaki, Komga and Kavita"
+license = "MIT"
+repository = "https://github.com/jutsustudio/cbz-tools"
+keywords = ["cbz", "comicinfo", "manga", "komga", "webtoon"]
+categories = ["command-line-utilities", "multimedia::images"]
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "webp", "gif"] }
+imagesize = { version = "0.15.0", default-features = false, features = ["jpeg", "png", "webp", "gif", "heif"] }
+lopdf = "0.47.0"
+quick-xml = { version = "0.42.0", features = ["serialize"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+zip = { version = "9.5.1", default-features = false, features = ["deflate"] }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+
+# Image decoding in tests is slow unoptimised.
+[profile.dev.package."*"]
+opt-level = 2
