@@ -252,6 +252,8 @@ It needs `bsdtar` and `pdftoppm` on `PATH`.
 - [Mangaki](https://mangaki.app/): the iOS reader that tanaki serves
   ([source](https://github.com/jutsustudio/mangaki)).
 - [manga-translate](https://github.com/jutsustudio/manga-translate): translates manga pages.
+- [chapter-tracker](https://github.com/jutsustudio/chapter-tracker): your own reading list for
+  manga, manhwa, manhua and novels on Cloudflare's free plan.
 
 ## License
 
