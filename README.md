@@ -1,14 +1,22 @@
-<h1 align="center">cbz-tools</h1>
-
-<p align="center">Turn comics you already own into a clean CBZ library for
-<a href="https://github.com/jutsustudio/tanaki">tanaki</a>, Komga or Kavita.</p>
+<p align="center">
+  <img src="docs/hero.png" alt="cbz-tools: CBR, CB7, PDF, EPUB and image folders in, a clean CBZ library out" width="100%">
+</p>
 
 <p align="center">
+  <a href="https://github.com/jutsustudio/cbz-tools/actions/workflows/ci.yml"><img src="https://github.com/jutsustudio/cbz-tools/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <img src="https://img.shields.io/badge/Rust-2024-141414?logo=rust" alt="Rust 2024">
+  <img src="https://img.shields.io/badge/In-CBR%20%C2%B7%20CB7%20%C2%B7%20PDF%20%C2%B7%20EPUB-141414" alt="In: CBR, CB7, PDF, EPUB">
+  <img src="https://img.shields.io/badge/Out-CBZ%20%2B%20ComicInfo-141414" alt="Out: CBZ and ComicInfo">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-E0402B" alt="MIT"></a>
+</p>
+
+<p align="center">
+  <a href="https://mangaki.app/cbz-tools/">Website</a> ·
   <a href="#install">Install</a> ·
   <a href="#commands">Commands</a> ·
   <a href="#formats">Formats</a> ·
   <a href="#library-layout">Library layout</a> ·
-  <a href="https://github.com/jutsustudio/tanaki">tanaki</a>
+  <a href="https://mangaki.app/">Mangaki app</a>
 </p>
 
 ---

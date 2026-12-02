@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>cbz-tools hero</title>
+<style>
+  html, body { margin: 0; }
+  body {
+    position: relative;
+    width: 1200px;
+    height: 800px;
+    overflow: hidden;
+    background:
+      radial-gradient(rgba(20, 20, 20, .07) 1.2px, transparent 1.6px) 0 0 / 14px 14px,
+      #F2E8D9;
+    color: #141414;
+    font-family: -apple-system, "SF Pro Display", system-ui, sans-serif;
+  }
+  /* Everything stays between y 90 and 710, so the 1200x630 social card is a centre crop. */
+  .copy { position: absolute; left: 76px; top: 248px; width: 470px; }
+  h1 { margin: 0 0 18px; font-size: 56px; white-space: nowrap; font-weight: 800; letter-spacing: -2.5px; line-height: 1; }
+  p { margin: 0; max-width: 440px; font-size: 27px; line-height: 1.32; color: #3b352e; }
+  .tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+  .tags span {
+    padding: 7px 16px;
+    border: 1.5px solid rgba(20, 20, 20, .8);
+    border-radius: 999px;
+    font-size: 18px;
+    font-weight: 600;
+    background: #F2E8D9;
+  }
+  .tags span.seal { border-color: #E0402B; background: #E0402B; color: #F2E8D9; }
+  .cmd {
+    display: inline-block;
+    margin-top: 38px;
+    padding: 16px 20px;
+    border-radius: 12px;
+    background: #141414;
+    color: #F2E8D9;
+    white-space: nowrap;
+    font: 500 20px/1.3 "SF Mono", ui-monospace, Menlo, monospace;
+    box-shadow: 0 18px 36px rgba(20, 20, 20, .25);
+  }
+  .cmd b { color: #E0402B; font-weight: 500; }
+
+  .file {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 16px 11px 11px;
+    border-radius: 10px;
+    background: #FFFBF4;
+    white-space: nowrap;
+    font: 500 16px/1.2 "SF Mono", ui-monospace, Menlo, monospace;
+    box-shadow: 0 1px 3px rgba(20, 20, 20, .14), 0 12px 26px rgba(20, 20, 20, .14);
+  }
+  .file i {
+    font: 800 12px/1 -apple-system, system-ui, sans-serif;
+    font-style: normal;
+    letter-spacing: .08em;
+    padding: 6px 7px;
+    border-radius: 5px;
+    background: #141414;
+    color: #F2E8D9;
+  }
+  .f1 { left: 622px; top: 96px; transform: rotate(-3deg); }
+  .f2 { left: 930px; top: 150px; transform: rotate(4deg); }
+  .f3 { left: 600px; top: 166px; transform: rotate(2deg); }
+  .f4 { left: 616px; top: 240px; transform: rotate(-2deg); }
+  .f5 { left: 884px; top: 232px; transform: rotate(-4deg); }
+
+  .lib {
+    position: absolute;
+    left: 700px;
+    top: 362px;
+    width: 400px;
+    padding: 16px 22px 14px;
+    border-radius: 16px;
+    background: #FFFBF4;
+    box-shadow: 0 2px 4px rgba(20, 20, 20, .12), 0 22px 44px rgba(20, 20, 20, .2);
+    font: 500 17px/1 "SF Mono", ui-monospace, Menlo, monospace;
+  }
+  .lib header {
+    margin-bottom: 8px;
+    font: 700 12px/1 -apple-system, system-ui, sans-serif;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #8a7f73;
+  }
+  .lib div { display: flex; align-items: center; gap: 10px; height: 30px; }
+  .lib .d1 { padding-left: 26px; }
+  .lib .d2 { padding-left: 52px; }
+  .lib svg { width: 19px; height: 19px; flex: none; fill: none; stroke: #141414; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .lib .dir svg { fill: rgba(20, 20, 20, .1); }
+  .lib .cbz svg { stroke: #E0402B; }
+  .lib small { margin-left: auto; font: 500 14px/1 -apple-system, system-ui, sans-serif; color: #8a7f73; }
+
+  svg.thread { position: absolute; inset: 0; width: 1200px; height: 800px; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <h1>cbz-tools</h1>
+    <p>Turn comics you already own into a clean CBZ library.</p>
+    <div class="tags">
+      <span class="seal">Any format in, CBZ out</span>
+      <span>ComicInfo.xml</span>
+      <span>Library check</span>
+    </div>
+    <div class="cmd"><b>$</b> cbz-tools organize downloads/ -l /srv/manga</div>
+  </div>
+
+  <svg class="thread" viewBox="0 0 1200 800">
+    <path d="M884 296 C 880 318, 892 330, 900 352" fill="none" stroke="#E0402B" stroke-width="3" stroke-linecap="round" />
+    <path d="M891 344 L 900 356 L 906 341" fill="none" stroke="#E0402B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  </svg>
+
+  <div class="file f1"><i>CBR</i>Neon Koi v02 c012.5 [Group].cbr</div>
+  <div class="file f2"><i>CB7</i>Neon Koi 001.cb7</div>
+  <div class="file f3"><i>PDF</i>Neon Koi - 003.pdf</div>
+  <div class="file f4"><i>IMG</i>Neon Koi/Chapter 7/</div>
+  <div class="file f5"><i>EPUB</i>Night Market 002.epub</div>
+
+  <div class="lib">
+    <header>/srv/manga</header>
+    <div class="dir"><svg viewBox="0 0 20 20"><path d="M2.5 5.5a1.5 1.5 0 0 1 1.5-1.5h3.6l1.8 2h6.6a1.5 1.5 0 0 1 1.5 1.5v7a1.5 1.5 0 0 1-1.5 1.5h-12a1.5 1.5 0 0 1-1.5-1.5z"/></svg>Neon Koi/</div>
+    <div class="d1"><svg viewBox="0 0 20 20"><path d="M5 2.5h6.5l3.5 3.5v11.5h-10z M11.5 2.5v3.5h3.5 M7.5 10h5 M7.5 13h5"/></svg>series.json</div>
+    <div class="d1 cbz"><svg viewBox="0 0 20 20"><path d="M5 2.5h10v15h-10z M10 2.5v2 M10 6v2 M10 9.5v2 M8.5 13h3v2.5h-3z"/></svg>0001.cbz<small>from .cb7</small></div>
+    <div class="d1 cbz"><svg viewBox="0 0 20 20"><path d="M5 2.5h10v15h-10z M10 2.5v2 M10 6v2 M10 9.5v2 M8.5 13h3v2.5h-3z"/></svg>0003.cbz<small>from .pdf</small></div>
+    <div class="d1 cbz"><svg viewBox="0 0 20 20"><path d="M5 2.5h10v15h-10z M10 2.5v2 M10 6v2 M10 9.5v2 M8.5 13h3v2.5h-3z"/></svg>0007.cbz<small>from a folder</small></div>
+    <div class="d1 cbz"><svg viewBox="0 0 20 20"><path d="M5 2.5h10v15h-10z M10 2.5v2 M10 6v2 M10 9.5v2 M8.5 13h3v2.5h-3z"/></svg>0012.5.cbz<small>from .cbr</small></div>
+    <div class="dir"><svg viewBox="0 0 20 20"><path d="M2.5 5.5a1.5 1.5 0 0 1 1.5-1.5h3.6l1.8 2h6.6a1.5 1.5 0 0 1 1.5 1.5v7a1.5 1.5 0 0 1-1.5 1.5h-12a1.5 1.5 0 0 1-1.5-1.5z"/></svg>Night Market/</div>
+    <div class="d1"><svg viewBox="0 0 20 20"><path d="M5 2.5h6.5l3.5 3.5v11.5h-10z M11.5 2.5v3.5h3.5 M7.5 10h5 M7.5 13h5"/></svg>series.json</div>
+    <div class="d1 cbz"><svg viewBox="0 0 20 20"><path d="M5 2.5h10v15h-10z M10 2.5v2 M10 6v2 M10 9.5v2 M8.5 13h3v2.5h-3z"/></svg>0002.cbz<small>from .epub</small></div>
+  </div>
+</body>
+</html>
